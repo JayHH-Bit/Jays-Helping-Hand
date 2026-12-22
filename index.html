@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jay's Helping Hand | Mobile Mechanic — Dalzell &amp; 25-Mile Radius</title>
+  <title>Jay's Helping Hand | Mobile Auto Mechanic — Dalzell, SC</title>
   <style>
     :root {
       --navy: #1E293B;
@@ -37,7 +37,7 @@
     header {
       background: var(--navy);
       color: #FFFFFF;
-      padding: 2.5rem 1.25rem 2rem;
+      padding: 2.25rem 1.25rem 2rem;
       text-align: center;
       border-bottom: 4px solid var(--terracotta);
     }
@@ -51,8 +51,20 @@
     header p {
       color: #CBD5E1;
       font-size: 1rem;
-      max-width: 560px;
+      max-width: 540px;
       margin: 0 auto;
+    }
+
+    .area-pill {
+      display: inline-block;
+      margin-top: 0.85rem;
+      padding: 0.35rem 0.9rem;
+      background: rgba(194, 89, 52, 0.2);
+      border: 1px solid var(--terracotta);
+      border-radius: 999px;
+      color: #FDBA74;
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     .container {
@@ -62,7 +74,7 @@
     }
 
     .status-banner {
-      padding: 0.9rem 1.1rem;
+      padding: 0.85rem 1.1rem;
       border-radius: 10px;
       font-weight: 600;
       text-align: center;
@@ -95,33 +107,51 @@
 
     .card h2 {
       font-size: 1.25rem;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.9rem;
       color: var(--navy-dark);
     }
 
+    /* Orange-bordered service cards */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0.75rem;
-      margin-top: 0.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.85rem;
     }
 
-    .service-item {
-      background: #F1F5F9;
-      padding: 0.65rem 0.85rem;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--navy);
+    .service-card {
+      background: #FFFFFF;
+      border: 2px solid var(--terracotta);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.35rem;
     }
 
-    .area-note {
-      font-size: 0.95rem;
+    .service-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--navy-dark);
+    }
+
+    .service-desc {
+      font-size: 0.84rem;
       color: var(--muted);
     }
 
-    .area-note strong {
-      color: var(--navy-dark);
+    .service-price {
+      margin-top: 0.3rem;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--terracotta);
+    }
+
+    .pricing-note {
+      margin-top: 0.85rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
     }
 
     form {
@@ -138,7 +168,7 @@
       color: var(--navy);
     }
 
-    input, textarea {
+    input, textarea, select {
       width: 100%;
       padding: 0.75rem 0.85rem;
       border: 1px solid var(--border);
@@ -149,7 +179,7 @@
       background: #FFFFFF;
     }
 
-    input:focus, textarea:focus {
+    input:focus, textarea:focus, select:focus {
       outline: none;
       border-color: var(--terracotta);
       box-shadow: 0 0 0 3px rgba(194, 89, 52, 0.15);
@@ -222,7 +252,8 @@
 <body>
   <header>
     <h1>Jay's Helping Hand</h1>
-    <p>Straightforward, honest mobile auto maintenance &amp; light repair — coming to you within 25 miles of Dalzell, SC.</p>
+    <p>Mobile auto maintenance &amp; light repair — coming straight to your driveway.</p>
+    <div class="area-pill">Serving within 25 miles of Dalzell, SC</div>
   </header>
 
   <main class="container">
@@ -231,26 +262,40 @@
     </div>
 
     <section class="card">
-      <h2>Common Services</h2>
+      <h2>Services &amp; Starting Prices</h2>
       <div class="services-grid">
-        <div class="service-item">Oil &amp; Filter Changes</div>
-        <div class="service-item">Brake Pads &amp; Rotors</div>
-        <div class="service-item">Batteries &amp; Alternators</div>
-        <div class="service-item">Diagnostics &amp; Check Engine</div>
-        <div class="service-item">Fluid Checks &amp; Maintenance</div>
-        <div class="service-item">Pre-Purchase Inspections</div>
+        <div class="service-card">
+          <div class="service-title">Oil &amp; Filter Change</div>
+          <div class="service-desc">Labor only (bring your own oil &amp; filter, or ask for parts quote)</div>
+          <div class="service-price">$40</div>
+        </div>
+        <div class="service-card">
+          <div class="service-title">Brake Pads &amp; Rotors</div>
+          <div class="service-desc">Per axle labor — front or rear</div>
+          <div class="service-price">$100 / axle</div>
+        </div>
+        <div class="service-card">
+          <div class="service-title">Battery Replacement</div>
+          <div class="service-desc">Swap &amp; terminal cleaning</div>
+          <div class="service-price">$50</div>
+        </div>
+        <div class="service-card">
+          <div class="service-title">Fluid Checks &amp; Top-Offs</div>
+          <div class="service-desc">Coolant, brake, washer &amp; oil check</div>
+          <div class="service-price">$25</div>
+        </div>
+        <div class="service-card">
+          <div class="service-title">Wipers, Bulbs &amp; Air Filters</div>
+          <div class="service-desc">Engine/cabin filters, headlights, blades</div>
+          <div class="service-price">$20+</div>
+        </div>
+        <div class="service-card">
+          <div class="service-title">Other Light Maintenance</div>
+          <div class="service-desc">Not listed? Send a note for a quick quote</div>
+          <div class="service-price">Quote</div>
+        </div>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>25-Mile Service Area (All Directions)</h2>
-      <p class="area-note">
-        Based in <strong>Dalzell, SC</strong> and serving a <strong>25-mile radius in every direction</strong>—including
-        Sumter, Shaw AFB, Oswego, Horatio, Wedgefield, Stateburg, Rembert, Cherryvale, Mayesville, Pinewood,
-        Camden, Bishopville, Elliott, Lynchburg, Alcolu, and Eastover.
-        <br /><br />
-        <em>Not sure if your city or address is inside 25 miles? Submit a request anyway and I'll confirm.</em>
-      </p>
+      <p class="pricing-note">Prices are labor estimates — final total confirmed before work begins.</p>
     </section>
 
     <section class="card">
@@ -272,8 +317,8 @@
         </div>
 
         <div class="row-2">
-          <label>City / Area (25 mi of Dalzell)
-            <input type="text" id="city" required placeholder="e.g., Sumter, Shaw AFB, Camden" />
+          <label>City / Area (Within 25 mi of Dalzell)
+            <input type="text" id="city" required placeholder="e.g., Dalzell, Sumter, Shaw AFB" />
           </label>
           <label>Preferred Date (Any day)
             <input type="date" id="date" required />
@@ -285,7 +330,7 @@
         </label>
 
         <label>What do you need help with?
-          <textarea id="notes" rows="3" placeholder="Brakes, oil change, battery, warning light, etc."></textarea>
+          <textarea id="notes" rows="3" placeholder="Oil change, brakes, battery, bulbs, filters, etc."></textarea>
         </label>
 
         <button type="submit" id="submitBtn">Request Appointment</button>
@@ -294,12 +339,12 @@
     </section>
 
     <footer>
-      &copy; <span id="year"></span> Jay's Helping Hand &middot; Dalzell, SC
+      &copy; <span id="year"></span> Jay's Helping Hand &middot; 25-Mile Radius Around Dalzell, SC
     </footer>
   </main>
 
   <script>
-    const SCRIPT_URL = https://script.google.com/macros/s/AKfycbxrDRjeAXRge_59mw59Sj0NjHM3aDWSu_U56uHGkIygeE6XwXF9DebRHxCnMSz6ZtA/exec;
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxrDRjeAXRge_59mw59Sj0NjHM3aDWSu_U56uHGkIygeE6XwXF9DebRHxCnMSz6ZtA/exec';
     const formLoadTime = Date.now();
 
     document.getElementById('year').textContent = new Date().getFullYear();
